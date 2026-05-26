@@ -1,0 +1,43 @@
+/* products.component.css */
+
+/* Main Container */
+.container{
+    padding: 50px 20px;
+}
+
+/* Row Gap */
+.row{
+    row-gap: 35px;
+}
+
+/* Product Column */
+.col-4{
+    display: flex;
+    justify-content: center;
+}
+
+/* Responsive Layout */
+@media(max-width:992px){
+
+    .col-4{
+        width: 50%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .col-4{
+        width: 100%;
+    }
+
+}
+
+/* Empty Message */
+li{
+    list-style: none;
+    font-size: 1.3rem;
+    color: #64748b;
+    margin-top: 40px;
+    text-align: center;
+}

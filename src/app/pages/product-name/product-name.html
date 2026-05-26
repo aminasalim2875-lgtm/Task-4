@@ -1,0 +1,64 @@
+<!-- product-detail.component.html -->
+
+<div class="container product-detail-container">
+
+    <div class="row align-items-center">
+
+        <!-- Product Image -->
+        <div class="col-lg-6 mb-4">
+
+            <div class="product-image">
+
+                <img src="{{productDetails.image}}"
+                     alt="">
+
+            </div>
+
+        </div>
+
+        <!-- Product Details -->
+        <div class="col-lg-6">
+
+            <div class="product-details">
+
+                <h1 class="product-title">
+                    {{productDetails.title}}
+                </h1>
+
+                <h2 class="product-price">
+                    {{productDetails.price}}
+                </h2>
+
+                <p class="product-description">
+                    {{productDetails.description}}
+                </p>
+
+                <!-- Features -->
+                <div class="product-features">
+
+                    <h4>{{productDetails.category}}</h4>
+
+                   
+
+                </div>
+
+                <!-- Buttons -->
+                <div class="product-buttons">
+
+                    <button class="btn-cart">
+                        Add to Cart
+                    </button>
+
+                    <button class="btn-buy">
+                        Buy Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

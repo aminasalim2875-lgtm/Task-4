@@ -1,0 +1,121 @@
+/* navbar.component.css */
+
+/* Navbar Background */
+.navbar{
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    padding: 14px 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Brand Logo */
+.navbar-brand{
+    color: #ffffff !important;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.navbar-brand span{
+    color: #38bdf8;
+}
+
+/* Nav Items */
+.navbar-nav{
+    gap: 15px;
+}
+
+/* Nav Links */
+.nav-link{
+    color: #f1f5f9 !important;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+}
+
+/* Hover Effect */
+.nav-link:hover{
+    color: #38bdf8 !important;
+}
+
+/* Underline Animation */
+.nav-link::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background: #38bdf8;
+    transition: 0.3s;
+}
+
+.nav-link:hover::after{
+    width: 100%;
+}
+
+/* Active Link */
+.nav-link.active{
+    color: #38bdf8 !important;
+}
+
+/* Search Input */
+.form-control{
+    border-radius: 25px;
+    border: none;
+    padding: 10px 15px;
+    min-width: 220px;
+}
+
+.form-control:focus{
+    box-shadow: 0 0 8px #38bdf8;
+    border: none;
+}
+
+/* Search Button */
+.btn-search{
+    background: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.btn-search:hover{
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* Mobile Toggle Button */
+.navbar-toggler{
+    background: white;
+    border-radius: 8px;
+    border: none;
+    padding: 6px 10px;
+}
+
+/* Responsive */
+@media(max-width: 991px){
+
+    .navbar-nav{
+        text-align: center;
+        padding-top: 15px;
+    }
+
+    .form-control{
+        margin-top: 10px;
+    }
+
+    .d-flex{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn-search{
+        width: 100%;
+    }
+}

@@ -1,0 +1,125 @@
+/* carousel.component.css */
+
+/* Carousel Main */
+.carousel{
+    margin-top: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Image Size */
+.carousel-img{
+    height: 85vh;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+/* Caption Position */
+.carousel-caption{
+    bottom: 28%;
+    text-align: left;
+}
+
+/* Heading */
+.carousel-caption h1{
+    font-size: 4rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 15px;
+    animation: slideDown 1s ease;
+}
+
+/* Paragraph */
+.carousel-caption p{
+    font-size: 1.3rem;
+    color: #f1f5f9;
+    margin-bottom: 20px;
+    max-width: 600px;
+    animation: slideUp 1s ease;
+}
+
+/* Button */
+.btn-shop{
+    background: #38bdf8;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.btn-shop:hover{
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* Indicators */
+.carousel-indicators button{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+/* Controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 50%;
+}
+
+/* Animations */
+@keyframes slideDown{
+    from{
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media(max-width: 768px){
+
+    .carousel-img{
+        height: 60vh;
+    }
+
+    .carousel-caption{
+        bottom: 18%;
+        text-align: center;
+    }
+
+    .carousel-caption h1{
+        font-size: 2rem;
+    }
+
+    .carousel-caption p{
+        font-size: 1rem;
+    }
+
+    .btn-shop{
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+}

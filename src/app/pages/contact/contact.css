@@ -1,0 +1,98 @@
+/* contact.component.css */
+
+.contact-section{
+    padding: 80px 20px;
+    background: #f8fafc;
+}
+
+/* Header */
+.contact-header{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-header h1{
+    font-size: 3rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.contact-header p{
+    font-size: 1.1rem;
+    color: #475569;
+}
+
+/* Contact Info */
+.contact-info{
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.contact-info h3{
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #0f172a;
+}
+
+.contact-info p{
+    font-size: 1.05rem;
+    color: #475569;
+    margin-bottom: 18px;
+}
+
+/* Form */
+.contact-form{
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Inputs */
+.form-control{
+    border-radius: 12px;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    font-size: 16px;
+}
+
+.form-control:focus{
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56,189,248,0.5);
+}
+
+/* Button */
+.contact-btn{
+    background: #38bdf8;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Hover */
+.contact-btn:hover{
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .contact-header h1{
+        font-size: 2.3rem;
+    }
+
+    .contact-info,
+    .contact-form{
+        padding: 25px;
+    }
+
+}

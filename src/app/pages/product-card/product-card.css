@@ -1,0 +1,94 @@
+/* product-card.component.css */
+
+/* Card Main */
+.card{
+    width: 100%;
+    max-width: 320px;
+    height: 480px; /* Same Height */
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.4s ease;
+    background: white;
+    margin: 20px auto;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* Product Image */
+.card-img-top{
+    width: 100%;
+    height: 250px; /* Same Image Height */
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* Zoom Image on Hover */
+.card:hover .card-img-top{
+    transform: scale(1.05);
+}
+
+/* Card Body */
+.card-body{
+    flex: 1; /* Equal Content Space */
+    padding: 20px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Product Name */
+.card-title{
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+/* Brand Text */
+.card-text{
+    color: #64748b;
+    font-size: 1rem;
+    margin-bottom: 18px;
+}
+
+/* Price Button */
+.btn-primary{
+    background: linear-gradient(to right, #38bdf8, #0ea5e9);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.btn-primary:hover{
+    background: linear-gradient(to right, #0ea5e9, #0284c7);
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .card{
+        max-width: 100%;
+        height: 460px;
+    }
+
+    .card-img-top{
+        height: 220px;
+    }
+
+}
